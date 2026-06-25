@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/", "dest": "/NSM_Agent_v10_fixed.html" },
+    { "src": "/(.*)", "dest": "/NSM_Agent_v10_fixed.html" }
+  ]
+}
+
